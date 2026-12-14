@@ -23,3 +23,6 @@ Before installing Llamalert, ensure you have the following:
    git clone https://github.com/aimldr/llamalert.git
    cd llamalert
    ```
+
+## Licence
+BANKON License: see [LICENSE](LICENSE). This software is under [MIT](LICENSE.MIT).
